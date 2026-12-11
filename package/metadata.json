@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "instantdesktopswitch",
+        "Name": "Instant Desktop Switch",
+        "Description": "Meta+1..9 switch virtual desktops without the slide animation; gestures and scrolling keep it.",
+        "Version": "1.0",
+        "License": "GPL-3.0+",
+        "Category": "Workspace"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "KPackageStructure": "KWin/Script"
+}
