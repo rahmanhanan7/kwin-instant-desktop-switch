@@ -5,7 +5,13 @@
         "Description": "Meta+1..9 switch virtual desktops without the slide animation; gestures and scrolling keep it.",
         "Version": "1.0",
         "License": "GPL-3.0+",
-        "Category": "Workspace"
+        "Category": "Workspace",
+        "Authors": [
+            {
+                "Name": "rahmanhanan7"
+            }
+        ],
+        "Website": "https://github.com/rahmanhanan7/kwin-instant-desktop-switch"
     },
     "X-Plasma-API": "javascript",
     "X-Plasma-MainScript": "code/main.js",
