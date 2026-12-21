@@ -30,11 +30,11 @@ cd kwin-instant-desktop-switch
 ./install.sh
 ```
 
-This moves Meta+1…9 from KWin's built-in "Switch to Desktop N" to the
-instant version. Your other shortcuts for those actions, such as Ctrl+F1, stay
-as they are and keep the animation. If another action already uses one of the
-keys (for example "Activate Task Manager Entry 8"), that key is skipped and
-the installer tells you.
+This replaces any existing Meta+1…9 bindings (such as "Activate Task Manager
+Entry 1…9" or KWin's built-in "Switch to Desktop 1…9") with the instant
+version. Other shortcuts on those actions, such as Ctrl+F1, stay as they are.
+The installer prints what it replaced and remembers the previous bindings so
+uninstall can restore them.
 
 To change the keys later, go to **System Settings → Keyboard → Shortcuts →
 KWin** and search for "Instant".
@@ -45,8 +45,8 @@ KWin** and search for "Instant".
 ./uninstall.sh
 ```
 
-This gives Meta+1…9 back to KWin's normal desktop switching and removes the
-script.
+This gives Meta+1…9 back to the actions that previously held them and removes
+the script.
 
 ## Recording the demo
 
