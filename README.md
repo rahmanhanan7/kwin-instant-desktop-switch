@@ -5,6 +5,12 @@ Touchpad swipes and Meta+Alt+scroll keep the normal slide.
 
 ![Demo: keyboard is instant, mouse and touchpad slide](demo/demo.gif)
 
+## Screenshots
+
+| KWin Scripts (System Settings) | Live status & `Meta+1…9` bindings |
+| --- | --- |
+| ![Instant Desktop Switch enabled in System Settings KWin Scripts](screenshots/kwin-scripts.png) | ![Live kpackagetool6, Slide effect, and KGlobalAccel bindings in Konsole](screenshots/terminal-status.png) |
+
 ## Why
 
 The Slide effect is nice when you drag between desktops with a touchpad,
@@ -52,8 +58,9 @@ the script.
 
 `demo/record.sh` records the GIF above. It presses the shortcuts and scrolls
 by itself, then asks you to swipe on the touchpad. It needs `ydotool`,
-`ffmpeg` and the GPU Screen Recorder flatpak. Everything on screen is recorded,
-so close anything private first.
+`ffmpeg`, `bc`, `fontconfig` (`fc-match`), `notify-send`, and the GPU Screen
+Recorder flatpak. Everything on screen is recorded, so close anything private
+first.
 
 ## License
 
